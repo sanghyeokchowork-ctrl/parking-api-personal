@@ -1,11 +1,38 @@
-HELP.md
-.gradle
-build/
-!gradle/wrapper/gradle-wrapper.jar
-!**/src/main/**/build/
-!**/src/test/**/build/
+# ==================================
+# 1. 빌드 및 컴파일 파일 (팀원의 원격 내용)
+# ==================================
+# Compiled class file
+*.class
 
-### STS ###
+# Log file
+*.log
+hs_err_pid*
+replay_pid*
+
+# Package Files (JAR, WAR, ZIP 등)
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Gradle/Maven Build Directories
+/build/
+/out/
+/target/
+
+
+# ==================================
+# 2. 개발 도구 및 IDE 관련 (당신의 로컬 내용)
+# ==================================
+
+### Gradle ###
+.gradle
+!gradle/wrapper/gradle-wrapper.jar
+
+### STS/Eclipse ###
 .apt_generated
 .classpath
 .factorypath
@@ -14,17 +41,12 @@ build/
 .springBeans
 .sts4-cache
 bin/
-!**/src/main/**/bin/
-!**/src/test/**/bin/
 
 ### IntelliJ IDEA ###
 .idea
 *.iws
 *.iml
 *.ipr
-out/
-!**/src/main/**/out/
-!**/src/test/**/out/
 
 ### NetBeans ###
 /nbproject/private/
@@ -35,3 +57,6 @@ out/
 
 ### VS Code ###
 .vscode/
+
+# Help files
+HELP.md
